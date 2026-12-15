@@ -1,0 +1,86 @@
+body.home{background:#080808}
+.h-label b{color:var(--sky);font-weight:500}
+.h-hero{position:relative;min-height:max(680px,100svh);background:#0b0c0b;overflow:hidden;color:#fff}
+.h-hero .photo{position:absolute;top:0;right:0;width:64%;height:100%;object-fit:cover;object-position:50% 16%;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 30%);mask-image:linear-gradient(to right,transparent 0,#000 30%)}
+.h-hero .inner{position:relative;z-index:2;min-height:max(680px,100svh);padding:0 28px 28px;display:grid;grid-template-rows:1fr auto;max-width:1440px;margin:0 auto}
+.h-main{display:grid;grid-template-columns:minmax(0,520px) 1fr minmax(0,250px);align-items:center;padding-top:110px}
+.h-title{font-family:var(--sans);font-weight:500;text-transform:uppercase;font-size:clamp(44px,5.4vw,78px);line-height:1.02;letter-spacing:-.035em;margin:0}
+.h-title a{display:inline-grid;place-items:center;width:.72em;height:.72em;vertical-align:.02em;margin-left:.15em;transition:transform 200ms var(--ease)}
+.h-title a:hover{transform:rotate(45deg)}
+.h-title svg{width:100%;height:100%}
+.h-lede{margin-top:22px;max-width:440px;font-size:16px;line-height:1.55;color:#cfd3cc}
+.h-lede strong{color:#fff;font-weight:500}
+.h-side{grid-column:3;align-self:center;padding:18px 22px;border-radius:16px;border:1px solid rgba(255,255,255,.16);background:rgba(10,11,10,.62);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.h-side ul{list-style:none;margin:0;padding:0;font-size:22px;line-height:1.45;text-transform:uppercase;letter-spacing:-.01em}
+.h-side a:hover{color:var(--sky)}
+.h-side p{margin-top:14px;font-size:14px;color:#ddd;line-height:1.3}
+.h-bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.h-cards{display:flex;gap:10px;flex-wrap:wrap}
+.h-card{width:160px;height:150px;border-radius:16px;border:1px solid rgba(255,255,255,.22);background:rgba(40,44,40,.45);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:12px 14px;display:flex;flex-direction:column;justify-content:space-between;position:relative}
+.h-card .top{font-size:13px;line-height:1.15}
+.h-card .big{font-size:44px;letter-spacing:-.04em;line-height:1}
+.h-card .big span{font-size:55%;vertical-align:.4em}
+.h-card .bot{font-size:12px;line-height:1.15;color:#e8e8e8}
+.h-card img{position:absolute;top:10px;right:10px;width:30px;height:30px}
+.h-social{display:flex;align-items:center;gap:14px;padding:12px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(40,44,40,.35);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:14px}
+.h-social a:hover{color:var(--sky)}
+
+@media (max-width:1000px){
+  .h-main{grid-template-columns:1fr;padding-top:96px;gap:28px}
+  .h-side{grid-column:1}
+  .h-hero .photo{width:100%;opacity:.45;-webkit-mask-image:none;mask-image:none}
+}
+@media (max-width:700px){
+  .h-card{width:calc(50% - 5px)}
+}
+
+/* ---- Sections below the hero ---- */
+.hw{max-width:1240px;margin:0 auto;padding:0 28px}
+.h-learn h2,.h-students h2,.h-foot h2{font-family:var(--sans);font-weight:700;letter-spacing:-.05em;line-height:1.02;color:#fff;margin:0}
+.h-learn{background:#080808;padding:140px 0 120px}
+.h-learn-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:center}
+.h-learn h2{font-size:clamp(44px,5.4vw,76px)}
+.h-learn-copy p{margin-top:26px;font-size:clamp(18px,1.6vw,22px);line-height:1.5;color:#cfd3cc;max-width:30em}
+.h-btn{display:inline-flex;align-items:center;gap:10px;margin-top:34px;padding:14px 26px;min-height:48px;border-radius:999px;background:#fff;color:#070707;font-size:16px;font-weight:500;transition:background 150ms var(--ease)}
+.h-btn:hover{background:#d6d6d6}
+.h-btn:hover .arr{transform:translateX(3px)}
+.h-btn .arr{display:inline-block;transition:transform 150ms var(--ease)}
+.h-learn-photo{margin:0;border-radius:20px;overflow:hidden;aspect-ratio:4/3}
+.h-learn-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.h-students{background:#080808;padding:40px 0 140px}
+.h-students h2{font-size:clamp(44px,5.4vw,76px);margin-bottom:56px}
+.h-students-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px;align-items:end}
+.h-ph{margin:0}
+.h-ph img{width:100%;display:block;border-radius:20px;object-fit:cover}
+.h-ph.main img{aspect-ratio:3/4}
+.h-ph.side img{aspect-ratio:4/3}
+.h-ph figcaption{margin-top:14px;font-size:15px;line-height:1.5;color:#bdbdbd;max-width:34em}
+.h-more{display:inline-flex;align-items:center;gap:10px;margin-top:44px;min-height:48px;font-size:18px;font-weight:500;color:#fff;border-bottom:1px solid rgba(255,255,255,.4);transition:border-color 150ms var(--ease)}
+.h-more:hover{border-color:#fff}
+.h-more .arr{display:inline-block;transition:transform 150ms var(--ease)}
+.h-more:hover .arr{transform:translateX(3px)}
+.h-foot{background:#080808;border-top:1px solid rgba(255,255,255,.1);padding:72px 0 36px}
+.h-foot-ask{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.h-foot h2{font-size:clamp(32px,3.6vw,52px)}
+.h-foot-ask .h-btn{margin-top:0}
+.h-foot-row{margin-top:56px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.h-mark{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:800;font-size:20px;letter-spacing:-.04em;color:#fff;min-height:44px}
+.h-mark img{width:34px;height:34px;padding:3px;background:#fff;border-radius:9px}
+.h-foot-row nav{display:flex;align-items:center;gap:10px;font-size:15px;color:#bdbdbd}
+.h-foot-row nav a{padding:10px 2px;min-height:44px;display:inline-flex;align-items:center;transition:color 150ms var(--ease)}
+.h-foot-row nav a:hover{color:#fff}
+.h-foot-row nav span{color:#555}
+.h-legal{margin-top:22px;font-size:13px;color:#8a8a8a}
+@media (max-width:900px){
+  .h-learn{padding:96px 0 80px}
+  .h-learn-grid{grid-template-columns:1fr;gap:36px}
+  .h-students{padding:24px 0 96px}
+  .h-students h2{margin-bottom:32px}
+  .h-students-grid{grid-template-columns:1fr;gap:36px}
+  .h-foot-row{flex-direction:column;align-items:flex-start}
+  .h-foot-row nav{flex-wrap:wrap}
+}
+@media (max-width:700px){
+  .hw{padding:0 20px}
+  .h-btn{width:100%;justify-content:center}
+}
