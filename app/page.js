@@ -1,82 +1,114 @@
 import Link from 'next/link';
 import Nav from '../components/Nav';
+import Footer from '../components/Footer';
+import HeroBoard from '../components/HeroBoard';
+import { Magnetic, Tilt } from '../components/fx';
+import { Arrow, Mark, Ticker, Marquee } from '../components/ui';
+import { WINS } from '../lib/wins';
+import { LEVELS, TOPICS, LVNAME, LVRANGE } from '../lib/topics';
+
+const ROW = WINS.slice(0, 8), ROW2 = WINS.slice(8);
+
+function WinCard({ w }) {
+  const [name, alt, tag] = w;
+  return (
+    <Tilt as="figure" className="pin mq-pin">
+      <img src={`/images/wins/${name}.jpg`} alt={alt} loading="lazy" />
+      {tag && <figcaption>{tag}</figcaption>}
+    </Tilt>
+  );
+}
 
 export default function Home() {
   return (
-    <div className="home">
+    <div className="site home">
       <Nav active="/" />
       <main id="main">
-        <section className="h-hero">
-          <img className="photo" src="/images/portrait.jpg" alt="Rathish Ravi, ChessVathiyar, smiling against a black background" />
-          <div className="inner">
-            <div className="h-main">
-              <div>
-                <p className="h-label">| <b>Vanakam!</b> I&apos;m Rathish Ravi</p>
-                <h1 className="h-title">Chess,<br />made simple.
-                  <Link href="/topics" aria-label="See the topics">
-                    <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" stroke="currentColor" strokeOpacity=".55" /><path d="M7.5 16.5 16.5 7.5M9 7.5h7.5V15" stroke="currentColor" strokeWidth="1.1" /></svg>
-                  </Link>
-                </h1>
-                <p className="h-lede">I&apos;m a <strong>chess teacher, creator and entrepreneur</strong> on a mission to make chess simple, enjoyable and accessible to everyone, whether you&apos;ve never touched a board or you&apos;re chasing your next rating jump.</p>
-              </div>
-              <div className="h-side">
-                <ul><li><Link href="/topics">Topics</Link></li><li><Link href="/students">Students&apos; wins</Link></li><li><Link href="/tournaments">Tournaments</Link></li></ul>
-                <p>From zero to 1500,<br />one topic at a time</p>
-              </div>
+        <section className="hx">
+          <div className="hx-board">
+            <HeroBoard />
+            <h1 className="hx-title">
+              <span className="ln"><span>Chess,</span></span>{' '}
+              <span className="ln"><span>made</span></span>{' '}
+              <span className="ln"><span>simple.<Mark kind="scribble" className="hx-mk" delay={1300} /></span></span>
+            </h1>
+          </div>
+
+          <div className="hx-side">
+            <p className="hx-hi"><span className="mkr">Vanakam!</span> I&apos;m Rathish Ravi</p>
+            <figure className="pin hx-pin">
+              <img src="/images/portrait.jpg" alt="Rathish Ravi, ChessVathiyar, smiling against a black background" />
+            </figure>
+            <p className="hx-lede">I&apos;m a <strong>chess teacher, creator and entrepreneur</strong> on a mission to make chess simple, enjoyable and accessible to everyone, whether you&apos;ve never touched a board or you&apos;re chasing your next rating jump.</p>
+            <div className="acts">
+              <Magnetic href="/contact" className="cta">Message Rathish <Arrow /></Magnetic>
+              <Link className="tlink" href="/topics">See the 74 topics <Arrow /></Link>
             </div>
-            <div className="h-bottom">
-              <div className="h-cards">
-                <Link className="h-card" href="/topics"><span className="top">Learn in the<br />right order.</span><img src="/images/pieces/wN.svg" alt="" /><span className="bot">5 levels<br />74 topics</span></Link>
-                <Link className="h-card" href="/about"><span className="big">1670<span>↗</span></span><span className="bot">FIDE rating</span></Link>
-                <Link className="h-card" href="/about"><span className="big">8th<span>↗</span></span><span className="bot">2026 Nationals<br />for Tamil Nadu</span></Link>
-              </div>
-              <div className="h-social"><a href="https://www.instagram.com/chessvathiyar/" target="_blank" rel="noopener">Instagram ↗</a><span aria-hidden="true">·</span><span lang="ta">வாத்தியார்</span> means teacher</div>
+          </div>
+
+          <ul className="rank" aria-label="Rathish in numbers">
+            <li><Link href="/about"><b><Ticker to={1670} from={800} /></b><span>FIDE rating</span></Link></li>
+            <li><Link href="/about"><b><Ticker to={8} suffix="th" /></b><span>2026 Nationals for Tamil Nadu</span></Link></li>
+            <li><Link href="/topics"><b><Ticker to={74} /></b><span>topics in 5 levels, from zero to 1500</span></Link></li>
+            <li className="tamil"><a href="https://www.instagram.com/chessvathiyar/" target="_blank" rel="noopener"><b lang="ta">வாத்தியார்</b><span>means teacher · Instagram <Arrow dir="out" /></span></a></li>
+          </ul>
+        </section>
+
+        <section className="wins-strip" aria-labelledby="students-title">
+          <div className="w">
+            <h2 id="students-title" className="big" data-rv>Meet my <span className="u">students.<Mark kind="underline" delay={200} /></span></h2>
+            <p className="sub" data-rv>Real kids, real trophies: Chicago, Tata Steel, Kuala Lumpur, Tamil Nadu and more.</p>
+          </div>
+          <Marquee speed={70}>{ROW.map((w) => <WinCard key={w[0]} w={w} />)}</Marquee>
+          <Marquee speed={60} reverse>{ROW2.map((w) => <WinCard key={w[0]} w={w} />)}</Marquee>
+          <div className="w feat">
+            <Tilt as="figure" className="pin feat-a" data-rv>
+              <img src="/images/wins/01-girls-nationals.jpg" alt="A young student holding her trophy in front of the All-Girls National Chess Championships banner in Chicago" loading="lazy" />
+            </Tilt>
+            <div className="feat-copy" data-rv>
+              <p className="mkr feat-cap">My student with her trophy at the 20th Annual All-Girls National Chess Championships, Chicago, 2025.</p>
+              <Mark kind="arrow" className="feat-arrow" />
+              <Link className="tlink" href="/students">See all my students&rsquo; wins <Arrow /></Link>
             </div>
           </div>
         </section>
 
-        <section className="h-learn" aria-labelledby="learn-title">
-          <div className="hw h-learn-grid">
-            <div className="h-learn-copy">
-              <h2 id="learn-title">What should I learn next?</h2>
-              <p>I&rsquo;ve put 74 chess topics in the order I&rsquo;d teach them, from your first move to playing toward 1500 on Chess.com.</p>
-              <Link className="h-btn" href="/topics">Explore the roadmap <span className="arr">→</span></Link>
+        <section className="learn" aria-labelledby="learn-title">
+          <div className="w learn-top">
+            <div data-rv>
+              <h2 id="learn-title" className="big">What should I <span className="u">learn next?<Mark kind="circle" className="mk-wide" /></span></h2>
+              <p className="sub">I&rsquo;ve put 74 chess topics in the order I&rsquo;d teach them, from your first move to playing toward 1500 on Chess.com.</p>
             </div>
-            <figure className="h-learn-photo"><img src="/images/training.jpg" alt="Rathish thinking over his position at a national tournament" loading="lazy" /></figure>
+            <Tilt as="figure" className="pin learn-pin" data-rv>
+              <img src="/images/training.jpg" alt="Rathish thinking over his position at a national tournament" loading="lazy" />
+            </Tilt>
           </div>
-        </section>
 
-        <section className="h-students" aria-labelledby="students-title">
-          <div className="hw">
-            <h2 id="students-title">Meet my students.</h2>
-            <div className="h-students-grid">
-              <figure className="h-ph main">
-                <img src="/images/wins/01-girls-nationals.jpg" alt="A young student holding her trophy in front of the All-Girls National Chess Championships banner in Chicago" loading="lazy" />
-                <figcaption>My student with her trophy at the 20th Annual All-Girls National Chess Championships, Chicago, 2025.</figcaption>
-              </figure>
-              <figure className="h-ph side">
-                <img src="/images/wins/16-festival-winners.jpg" alt="A group of young players holding trophies and certificates at a festival chess tournament" loading="lazy" />
-                <figcaption>Trophies and certificates at a Mid-Autumn Festival chess tournament.</figcaption>
-              </figure>
+          <div className="chase" aria-hidden="true">
+            <div className="chase-track">
+              {LEVELS.map((L) => {
+                const list = TOPICS.filter((t) => t.level === L.id);
+                return (
+                  <div className="chase-lv" key={L.id}>
+                    <span className="chase-name"><img src={`/images/pieces/${L.piece}.svg`} alt="" />{LVNAME[L.id]}<small>{LVRANGE[L.id]}</small></span>
+                    <div className="chase-sqs">
+                      {list.map((t) => {
+                        const i = TOPICS.indexOf(t);
+                        return <span key={t.n} className={`csq${i % 2 ? ' d' : ''}`} style={{ '--i': i }} data-t={t.title}>{t.n}</span>;
+                      })}
+                    </div>
+                  </div>
+                );
+              })}
             </div>
-            <Link className="h-more" href="/students">See my students&rsquo; wins <span className="arr">→</span></Link>
+            <span className="chase-start mkr">start here<Mark kind="arrow" /></span>
+          </div>
+          <div className="w">
+            <Magnetic href="/topics" className="cta">Explore the roadmap <Arrow /></Magnetic>
           </div>
         </section>
       </main>
-
-      <footer className="h-foot">
-        <div className="hw">
-          <div className="h-foot-ask">
-            <h2>Have a chess question?</h2>
-            <a className="h-btn" href="https://ig.me/m/chessvathiyar" target="_blank" rel="noopener">Message me on Instagram <span className="arr">↗</span></a>
-          </div>
-          <div className="h-foot-row">
-            <Link className="h-mark" href="/" aria-label="ChessVathiyar home"><img src="/images/pieces/wN.svg" alt="" />ChessVathiyar</Link>
-            <nav aria-label="Footer"><Link href="/topics">Topics</Link><span aria-hidden="true">·</span><Link href="/tournaments">Tournaments</Link><span aria-hidden="true">·</span><Link href="/about">About</Link><span aria-hidden="true">·</span><Link href="/contact">Contact</Link></nav>
-          </div>
-          <p className="h-legal">© 2026 ChessVathiyar · Chess pieces: cburnett set by Colin M.L. Burnett (GPLv2+), as used on Lichess.</p>
-        </div>
-      </footer>
+      <Footer ask />
     </div>
   );
 }

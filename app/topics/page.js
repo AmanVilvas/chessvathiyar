@@ -10,14 +10,14 @@ export const metadata = {
 
 export default function TopicsPage() {
   return (
-    <div className="page">
+    <div className="site">
       <Nav active="/topics" />
       <main id="main">
         <div className="tl-top" />
         <Topics />
         <NextBand href="/students">See my students&apos; wins</NextBand>
       </main>
-      <Footer />
+      <Footer ask />
     </div>
   );
 }

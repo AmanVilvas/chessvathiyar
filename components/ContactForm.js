@@ -1,5 +1,7 @@
 'use client';
 import { useState } from 'react';
+import { Magnetic } from './fx';
+import { Arrow } from './ui';
 
 /* Set this to your email to receive form messages by email.
    While it's empty, the form copies the message and opens an Instagram chat instead. */
@@ -39,7 +41,7 @@ export default function ContactForm() {
       <div className="field"><label htmlFor="fReason">What is it about?</label>
         <select id="fReason" name="reason"><option>A question about chess</option><option>A collaboration</option><option>Something else</option></select></div>
       <div className="field"><label htmlFor="fMsg">Your message</label><textarea id="fMsg" name="message" rows={5} required /><p className="err" id="eMsg">{err.msg}</p></div>
-      <button className="btn" type="submit">Send the message <span className="arr">→</span></button>
+      <Magnetic type="submit" className="cta">Send the message <Arrow /></Magnetic>
       <p className="status" id="fStatus" role="status">{status}</p>
     </form>
   );

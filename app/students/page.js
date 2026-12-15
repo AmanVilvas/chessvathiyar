@@ -11,7 +11,7 @@ export const metadata = {
 
 export default function Students() {
   return (
-    <div className="page">
+    <div className="site">
       <Nav active="/students" />
       <main id="main">
         <PageHero img="/images/wins/16-festival-winners.jpg" pos="50% 40%" label="Students' wins" title="My students' wins"
@@ -24,7 +24,7 @@ export default function Students() {
         </section>
         <NextBand href="/tournaments">Play in a community tournament</NextBand>
       </main>
-      <Footer />
+      <Footer ask />
     </div>
   );
 }

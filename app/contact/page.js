@@ -2,6 +2,7 @@ import Nav from '../../components/Nav';
 import Footer from '../../components/Footer';
 import NextBand from '../../components/NextBand';
 import PageHero from '../../components/PageHero';
+import { Arrow } from '../../components/ui';
 import ContactForm from '../../components/ContactForm';
 
 export const metadata = {
@@ -11,7 +12,7 @@ export const metadata = {
 
 export default function Contact() {
   return (
-    <div className="page">
+    <div className="site">
       <Nav active="/contact" />
       <main id="main">
         <PageHero img="/images/isb.jpg" pos="50% 55%" label="Contact" title="Ask me anything"
@@ -19,7 +20,7 @@ export default function Contact() {
         <section className="sec alt" id="contact">
           <div className="wrap contact-grid">
             <div className="head" style={{ margin: 0 }}>
-              <p className="alt-line">You can also message me on Instagram at <a className="link" href="https://www.instagram.com/chessvathiyar/" target="_blank" rel="noopener">@chessvathiyar <span className="arr">↗</span></a></p>
+              <p className="alt-line">You can also message me on Instagram at <a className="tlink" href="https://www.instagram.com/chessvathiyar/" target="_blank" rel="noopener">@chessvathiyar <Arrow dir="out" /></a></p>
             </div>
             <ContactForm />
           </div>

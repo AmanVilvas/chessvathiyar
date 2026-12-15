@@ -1,7 +1,14 @@
 import Link from 'next/link';
+import { Arrow } from './ui';
 
 export default function NextBand({ label = 'Next', href, children }) {
   return (
-    <section className="next"><div className="wrap"><div><span>{label}</span><Link href={href}>{children} →</Link></div></div></section>
+    <section className="nextb">
+      <Link href={href} className="nextb-in" data-rv>
+        <span className="mkr">{label}</span>
+        <span className="nextb-t">{children}</span>
+        <span className="nextb-go"><Arrow /></span>
+      </Link>
+    </section>
   );
 }
