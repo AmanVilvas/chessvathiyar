@@ -7,7 +7,7 @@ import ContactForm from '../../components/ContactForm';
 
 export const metadata = {
   title: 'Contact | ChessVathiyar',
-  description: 'Ask Rathish Ravi a question about chess, a collaboration, or anything else.',
+  description: 'Ask Rathish Ravi a question about chess, or anything else.',
 };
 
 export default function Contact() {
@@ -16,7 +16,7 @@ export default function Contact() {
       <Nav active="/contact" />
       <main id="main">
         <PageHero img="/images/isb.jpg" pos="50% 55%" label="Contact" title="Ask me anything"
-          lede="A question about a topic, a collaboration, or anything else. Send it here and I'll get back to you." />
+          lede="A question about a topic, or anything else. Send it here and I'll get back to you." />
         <section className="sec alt" id="contact">
           <div className="wrap contact-grid">
             <div className="head" style={{ margin: 0 }}>
