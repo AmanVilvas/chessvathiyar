@@ -9,7 +9,7 @@ const marker = Permanent_Marker({ subsets: ['latin'], weight: '400', variable: '
 
 export const metadata = {
   title: 'ChessVathiyar: chess, made simple',
-  description: 'Rathish Ravi (FIDE 1670), chess teacher, creator and entrepreneur. Chess made simple, enjoyable and accessible to everyone.',
+  description: 'Rathish Ravi (FIDE 1670), chess teacher and creator. Chess made simple, enjoyable and accessible to everyone.',
   openGraph: {
     title: 'ChessVathiyar: chess, made simple',
     description: 'Chess made simple, enjoyable and accessible to everyone.',

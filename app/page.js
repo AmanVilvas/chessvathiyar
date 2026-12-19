@@ -5,7 +5,8 @@ import HeroBoard from '../components/HeroBoard';
 import { Magnetic, Tilt } from '../components/fx';
 import { Arrow, Mark, Ticker, Marquee } from '../components/ui';
 import { WINS } from '../lib/wins';
-import { LEVELS, TOPICS, LVNAME, LVRANGE } from '../lib/topics';
+import { LEVELS, CORE, OPTIONAL_COUNT } from '../lib/lessons';
+import site from '../data/site.json';
 
 const ROW = WINS.slice(0, 8), ROW2 = WINS.slice(8);
 
@@ -39,17 +40,17 @@ export default function Home() {
             <figure className="pin hx-pin">
               <img src="/images/portrait.jpg" alt="Rathish Ravi, ChessVathiyar, smiling against a black background" />
             </figure>
-            <p className="hx-lede">I&apos;m a <strong>chess teacher, creator and entrepreneur</strong> on a mission to make chess simple, enjoyable and accessible to everyone, whether you&apos;ve never touched a board or you&apos;re chasing your next rating jump.</p>
-            <div className="acts">
-              <Magnetic href="/contact" className="cta">Message Rathish <Arrow /></Magnetic>
-              <Link className="tlink" href="/topics">See the 74 topics <Arrow /></Link>
+            <p className="hx-lede">I&apos;m a <strong>chess teacher and creator.</strong> I built ChessVathiyar because I believe chess should be free for everyone.</p>
+            <div className="acts hx-acts">
+              <Magnetic href={site.home.primary.href} className="cta xl">{site.home.primary.label} <Arrow /></Magnetic>
+              <Link className="cta-line" href={site.home.secondary.href}>{site.home.secondary.label}</Link>
             </div>
           </div>
 
           <ul className="rank" aria-label="Rathish in numbers">
             <li><Link href="/about"><b><Ticker to={1670} from={800} /></b><span>FIDE rating</span></Link></li>
             <li><Link href="/about"><b><Ticker to={8} suffix="th" /></b><span>2026 Nationals for Tamil Nadu</span></Link></li>
-            <li><Link href="/topics"><b><Ticker to={74} /></b><span>topics in 5 levels, from zero to 1500</span></Link></li>
+            <li><Link href="/topics"><b><Ticker to={CORE.length} /></b><span>core lessons across {LEVELS.length} levels, plus {OPTIONAL_COUNT} optional</span></Link></li>
             <li className="tamil"><a href="https://www.instagram.com/chessvathiyar/" target="_blank" rel="noopener"><b lang="ta">வாத்தியார்</b><span>means teacher · Instagram <Arrow dir="out" /></span></a></li>
           </ul>
         </section>
@@ -77,7 +78,7 @@ export default function Home() {
           <div className="w learn-top">
             <div data-rv>
               <h2 id="learn-title" className="big">What should I <span className="u">learn next?<Mark kind="circle" className="mk-wide" /></span></h2>
-              <p className="sub">I&rsquo;ve put 74 chess topics in the order I&rsquo;d teach them, from your first move to playing toward 1500 on Chess.com.</p>
+              <p className="sub">{site.home.roadmapCopy}</p>
             </div>
             <Tilt as="figure" className="pin learn-pin" data-rv>
               <img src="/images/training.jpg" alt="Rathish thinking over his position at a national tournament" loading="lazy" />
@@ -87,14 +88,14 @@ export default function Home() {
           <div className="chase" aria-hidden="true">
             <div className="chase-track">
               {LEVELS.map((L) => {
-                const list = TOPICS.filter((t) => t.level === L.id);
+                const list = CORE.filter((t) => t.level === L.level);
                 return (
-                  <div className="chase-lv" key={L.id}>
-                    <span className="chase-name"><img src={`/images/pieces/${L.piece}.svg`} alt="" />{LVNAME[L.id]}<small>{LVRANGE[L.id]}</small></span>
+                  <div className="chase-lv" key={L.level}>
+                    <span className="chase-name"><img src={`/images/pieces/${L.piece}.svg`} alt="" />{L.title}<small>{L.range}</small></span>
                     <div className="chase-sqs">
                       {list.map((t) => {
-                        const i = TOPICS.indexOf(t);
-                        return <span key={t.n} className={`csq${i % 2 ? ' d' : ''}`} style={{ '--i': i }} data-t={t.title}>{t.n}</span>;
+                        const i = CORE.indexOf(t);
+                        return <span key={t.id} className={`csq${i % 2 ? ' d' : ''}`} style={{ '--i': i }} data-t={t.topic}>{t.id}</span>;
                       })}
                     </div>
                   </div>
@@ -104,7 +105,7 @@ export default function Home() {
             <span className="chase-start mkr">start here<Mark kind="arrow" /></span>
           </div>
           <div className="w">
-            <Magnetic href="/topics" className="cta">Explore the roadmap <Arrow /></Magnetic>
+            <Magnetic href={site.home.roadmapLink.href} className="cta">{site.home.roadmapLink.label} <Arrow /></Magnetic>
           </div>
         </section>
       </main>

@@ -10,7 +10,7 @@ const ITEMS = [
   ['/contact', 'Contact', 'e'],
 ];
 
-export default function Nav({ active }) {
+export default function Nav({ active, action }) {
   return (
     <header className="bar">
       <Link className="logo" href="/" aria-label="ChessVathiyar home" aria-current={active === '/' ? 'page' : undefined}>
@@ -27,7 +27,9 @@ export default function Nav({ active }) {
           );
         })}
       </nav>
-      <Magnetic href="/contact" className="cta sm nav-cta" strength={0.25}>Message Rathish <Arrow /></Magnetic>
+      {action
+        ? <Link className="cta-line sm nav-cta" href={action.href}>{action.label}</Link>
+        : <Magnetic href="/contact" className="cta sm nav-cta" strength={0.25}>Message Rathish <Arrow /></Magnetic>}
     </header>
   );
 }
