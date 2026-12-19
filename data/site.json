@@ -1,0 +1,102 @@
+{
+  "version": "1.0",
+  "siteName": "ChessVathiyar",
+  "referenceSite": "https://chessvathiyar.vercel.app",
+  "routes": {
+    "home": "/",
+    "topics": "/topics",
+    "students": "/students",
+    "tournaments": "/tournaments",
+    "about": "/about",
+    "contact": "/contact"
+  },
+  "home": {
+    "heading": "Chess, made simple.",
+    "greeting": "Vanakam! I’m Rathish Ravi",
+    "bio": "I’m a chess teacher and creator. I built ChessVathiyar because I believe chess should be free for everyone.",
+    "primary": {
+      "label": "Start Learning",
+      "href": "/topics"
+    },
+    "secondary": {
+      "label": "Message Rathish",
+      "href": "/contact"
+    },
+    "roadmapHeading": "What should I learn next?",
+    "roadmapCopy": "I’ve put 86 core lessons in the order I’d teach them, from your first move to playing toward 1500 on Chess.com.",
+    "roadmapLink": {
+      "label": "Explore the roadmap",
+      "href": "/topics"
+    }
+  },
+  "topics": {
+    "title": "What should I learn next?",
+    "intro": "Pick your Chess.com rapid rating. Open a topic, watch the lesson and practise on Lichess.",
+    "beginner": {
+      "title": "New to chess? Not sure what these numbers mean?",
+      "text": "Relax! We’ll start from scratch, learn together and have fun playing chess.",
+      "label": "Start here",
+      "level": 1,
+      "lessonId": "1"
+    },
+    "watch": "Watch Lesson",
+    "practice": "Practise on Lichess",
+    "fallback": "Open on YouTube",
+    "optionalLabel": "Optional",
+    "invite": {
+      "title": "Ready to put your learning into practice?",
+      "text": "Join our free Sunday chess tournament on Lichess. Play, make mistakes, learn and come back stronger.",
+      "label": "Explore Sunday Tournaments",
+      "href": "/tournaments"
+    }
+  },
+  "tournaments": {
+    "heading": "Sunday Chess Tournament",
+    "kicker": "Play with us!",
+    "platform": "Lichess",
+    "price": "Free entry",
+    "welcome": "All levels welcome, even if it’s your first game.",
+    "host": "Hosted by Rathish Ravi",
+    "usualDay": "Sunday",
+    "usualTime": "19:30",
+    "timeZone": "Asia/Kolkata",
+    "timeLabel": "7:30 PM IST",
+    "waiting": "Next tournament link coming soon",
+    "join": "Join on Lichess",
+    "signup": {
+      "prompt": "First time on Lichess?",
+      "mobilePrompt": "New to Lichess?",
+      "label": "Create a free account",
+      "href": "https://lichess.org/signup"
+    },
+    "event": {
+      "url": null,
+      "startsAt": null,
+      "endsAt": null
+    }
+  },
+  "contact": {
+    "navAction": {
+      "label": "Start Learning",
+      "href": "/topics"
+    },
+    "greeting": "Vanakam!",
+    "heading": "Let’s talk chess.",
+    "body": "Have a chess question? Want to talk about coaching or a collaboration? Message me in Tamil or English.",
+    "primary": {
+      "label": "Message on WhatsApp",
+      "href": "https://wa.me/917448408684"
+    },
+    "secondary": {
+      "label": "@chessvathiyar",
+      "href": "https://www.instagram.com/chessvathiyar/"
+    },
+    "portrait": "assets/me.jpg",
+    "signature": "assets/Rathish-Lettering.png",
+    "portraitAlt": "Rathish Ravi smiling in front of a screen showing a chessboard.",
+    "back": {
+      "label": "Back to home",
+      "href": "/"
+    }
+  }
+}

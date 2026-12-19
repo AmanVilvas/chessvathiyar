@@ -1,0 +1,1806 @@
+{
+  "project": "Chess Vathiyar",
+  "version": "1.0",
+  "status": "Syllabus locked. Resource selections provisional pending final review.",
+  "date": "2026-12-17",
+  "ratingSystem": "Chess.com rapid",
+  "levels": [
+    {
+      "level": 1,
+      "title": "Beginner",
+      "range": "0–400",
+      "minInclusive": 0,
+      "maxInclusive": 399
+    },
+    {
+      "level": 2,
+      "title": "Developing",
+      "range": "400–800",
+      "minInclusive": 400,
+      "maxInclusive": 799
+    },
+    {
+      "level": 3,
+      "title": "Intermediate",
+      "range": "800–1000",
+      "minInclusive": 800,
+      "maxInclusive": 999
+    },
+    {
+      "level": 4,
+      "title": "Club player",
+      "range": "1000–1200",
+      "minInclusive": 1000,
+      "maxInclusive": 1199
+    },
+    {
+      "level": 5,
+      "title": "Strong club",
+      "range": "1200–1500",
+      "minInclusive": 1200,
+      "maxInclusive": 1500
+    }
+  ],
+  "lessons": [
+    {
+      "id": "1",
+      "level": 1,
+      "optional": false,
+      "topic": "The chessboard",
+      "goal": "Orient the board and name ranks, files and diagonals.",
+      "video": {
+        "title": "Chess Lesson # 1: The Chess pieces and the board | How to play Chess the right way",
+        "channel": "NM Robert Ramirez",
+        "url": "https://www.youtube.com/watch?v=GQvR_fLkNKo",
+        "language": "en",
+        "focus": "Board and pieces"
+      },
+      "practice": {
+        "title": "Board setup",
+        "url": "https://lichess.org/learn#/13",
+        "task": "Complete Board setup. Set up both armies twice, then flip the board and point to ten named squares.",
+        "kind": "learn"
+      }
+    },
+    {
+      "id": "2",
+      "level": 1,
+      "optional": false,
+      "topic": "How pieces move and capture",
+      "goal": "Trace legal moves, captures, blockers and knight jumps.",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=wI-oiVDAQcM",
+        "title": "How to Play Chess for Kids: Complete Beginner Guide | Full Video to start playing your first Game",
+        "channel": "CircleChess",
+        "language": "en",
+        "focus": "Stop after the six pieces and captures."
+      },
+      "practice": {
+        "title": "The rook",
+        "url": "https://lichess.org/learn#/1",
+        "task": "Start with the rook. Work through all six pieces, then Capture. Show why pawns move and capture differently.",
+        "kind": "learn"
+      }
+    },
+    {
+      "id": "3",
+      "level": 1,
+      "optional": false,
+      "topic": "Getting out of check",
+      "goal": "Find every legal way to answer a check.",
+      "video": {
+        "title": "Chess Lesson # 4: Check & Checkmate | How to play Chess the right way",
+        "channel": "NM Robert Ramirez",
+        "url": "https://www.youtube.com/watch?v=1FhcXDyyDts",
+        "language": "en",
+        "focus": "0:00–5:14"
+      },
+      "practice": {
+        "title": "Out of check",
+        "url": "https://lichess.org/learn#/11",
+        "task": "Solve six checks. Try moving the king, capturing and blocking. Explain why a knight check cannot be blocked.",
+        "kind": "learn"
+      }
+    },
+    {
+      "id": "4",
+      "level": 1,
+      "optional": false,
+      "topic": "Checkmate or stalemate?",
+      "goal": "Check for an attack on the king and search for any legal move.",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=mGuYHXfgDxY",
+        "title": "How to Play Chess: Rules for Beginners: Learn Game Basics, Board Setup, Moves, Castling, En Passant",
+        "channel": "Chess Talk",
+        "language": "en",
+        "focus": "5:08–7:22"
+      },
+      "practice": {
+        "title": "Stalemate",
+        "url": "https://lichess.org/learn#/16",
+        "task": "Work through Stalemate. Explain why the player has no legal move and is not in check. Change a piece to create a position with a legal move.",
+        "kind": "learn"
+      }
+    },
+    {
+      "id": "5",
+      "level": 1,
+      "optional": false,
+      "topic": "Promotion and en passant",
+      "goal": "Choose a promotion piece and know when en passant is legal.",
+      "video": {
+        "title": "Chess Lesson # 6: Special moves: promotion, castling, and en passant | How to play Chess correctly",
+        "channel": "NM Robert Ramirez",
+        "url": "https://www.youtube.com/watch?v=0EqJeujhrpM",
+        "language": "en",
+        "focus": "1:08–4:52 and 10:15 onward"
+      },
+      "practice": {
+        "title": "En passant",
+        "url": "https://lichess.org/learn#/15",
+        "task": "Finish the en passant exercises. Then name all four promotion choices and explain when the en passant right expires.",
+        "kind": "learn"
+      }
+    },
+    {
+      "id": "6",
+      "level": 1,
+      "optional": false,
+      "topic": "Castling",
+      "goal": "Check prior moves, empty squares and the king’s route.",
+      "video": {
+        "title": "How Do I Castle in Chess? | Castling | ChessKid",
+        "channel": "ChessKid",
+        "url": "https://www.youtube.com/watch?v=4dLZ5bv2tn8",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Castling",
+        "url": "https://lichess.org/learn#/14",
+        "task": "Finish Castling. Compare a rook under attack with a king crossing an attacked square.",
+        "kind": "learn"
+      }
+    },
+    {
+      "id": "7",
+      "level": 1,
+      "optional": false,
+      "topic": "Draw rules",
+      "goal": "Recognise a dead position, repetition, agreement and the move-count rules.",
+      "video": {
+        "title": "Chess Lesson # 8: Do you know the 7 ways a Chess game can be drawn? Stalemate, 50-move draw and more",
+        "channel": "NM Robert Ramirez",
+        "url": "https://www.youtube.com/watch?v=VwJFi1_ghts",
+        "language": "en",
+        "focus": "2:48–4:40 and 6:48 onward"
+      },
+      "practice": {
+        "title": "Types of Draws",
+        "url": "https://lichess.org/study/32eeXL15/C0FvRVf0",
+        "task": "Start with chapters 2–3 and 8. Compare threefold and 50-move claims with automatic draws after five repetitions or 75 moves each. Checkmate on the last move takes priority.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "8",
+      "level": 1,
+      "optional": false,
+      "topic": "Piece values",
+      "goal": "Use material values to estimate a trade.",
+      "video": {
+        "title": "Chess Piece Values - How much is each chess piece worth?",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=86Is6YemsyA",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Piece value",
+        "url": "https://lichess.org/learn#/17",
+        "task": "Count material in five positions. Check for mate before taking a more valuable piece.",
+        "kind": "learn"
+      }
+    },
+    {
+      "id": "9",
+      "level": 1,
+      "optional": false,
+      "topic": "Attack, defence and a first fork",
+      "goal": "Trace attacks and defenders. Recognise one piece attacking two targets.",
+      "video": {
+        "title": "A great Method to identify Threats in Chess | Chess Basics for Beginners",
+        "channel": "Chessfactor",
+        "url": "https://www.youtube.com/watch?v=_VNtVAFlSwI",
+        "language": "en",
+        "focus": "Start with the first threat example. The drill adds the fork."
+      },
+      "practice": {
+        "title": "Protection",
+        "url": "https://lichess.org/learn#/8",
+        "task": "Practise Protection, then picture a white knight on c7. Which two targets does it attack if Black has a king on e8 and rook on a8?",
+        "kind": "learn"
+      }
+    },
+    {
+      "id": "10",
+      "level": 1,
+      "optional": false,
+      "topic": "Hanging pieces",
+      "goal": "Tell an undefended piece from one you can safely take.",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=PdmUX2qC5lY",
+        "title": "How to Identify Unprotected Points | Beginner Level | IM Alex Astaneh | 2D",
+        "channel": "Chessfactor",
+        "language": "en",
+        "focus": "Use the first simple unprotected-piece example."
+      },
+      "practice": {
+        "title": "Capture",
+        "url": "https://lichess.org/learn#/7",
+        "task": "Use Capture. Before five captures, name the target and check if the opponent can recapture.",
+        "kind": "learn"
+      }
+    },
+    {
+      "id": "11",
+      "level": 1,
+      "optional": false,
+      "topic": "Mate in one",
+      "goal": "Check every king escape, capture and possible block.",
+      "video": {
+        "title": "Chess lesson # 11: Checkmates in 1 move - typical patterns you must know | Chess Tactics",
+        "channel": "NM Robert Ramirez",
+        "url": "https://www.youtube.com/watch?v=nNpfWy4yWdg",
+        "language": "en",
+        "focus": "3:17–8:06. Pause before each solution."
+      },
+      "practice": {
+        "title": "Mate in one",
+        "url": "https://lichess.org/learn#/12",
+        "task": "Finish Mate in one. Explain how two of your solutions cover every escape square.",
+        "kind": "learn"
+      }
+    },
+    {
+      "id": "12",
+      "level": 1,
+      "optional": false,
+      "topic": "The safety check",
+      "goal": "Ask what changed and what the opponent could do after your move.",
+      "video": {
+        "title": "Useful Tips to avoid Blunders | How to Blunder Less | Beginner Level | IM Kostya Kavutskiy",
+        "channel": "Chessfactor",
+        "url": "https://www.youtube.com/watch?v=AYy2A6HIcU0",
+        "language": "en",
+        "focus": "0:50–7:00. Focus on immediate threats."
+      },
+      "practice": {
+        "title": "Avoiding Blunders and Missed Wins",
+        "url": "https://lichess.org/study/bczlc52p/g53hmtwL",
+        "task": "Try the first two examples. Start by testing each choice against one reply. Leave harder lines for later and use your own game if needed.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "13",
+      "level": 1,
+      "optional": false,
+      "topic": "Opening principles",
+      "goal": "Control the centre, develop pieces and get the king safe.",
+      "video": {
+        "title": "3 Tips for the Start of Every Chess Game - For Beginners!",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=o74M2vKYpcc",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Guide on the Opening for Beginners!",
+        "url": "https://lichess.org/study/yn6gxOf8",
+        "task": "Use chapters 2–5. Play the first eight moves from each side and explain a centre move, a developing move and a king-safety decision.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "14",
+      "level": 1,
+      "optional": false,
+      "topic": "Common opening mistakes",
+      "goal": "Defend against early queen attacks and recognise Scholar’s Mate and Fool’s Mate.",
+      "video": {
+        "title": "How To PUNISH Early Queen Attacks In Chess",
+        "channel": "GothamChess",
+        "url": "https://www.youtube.com/watch?v=cY9zitJFglc",
+        "language": "en",
+        "focus": "0:40–8:15. The drill adds Fool’s Mate."
+      },
+      "practice": {
+        "title": "Scholar’s Mate! A Full Guide!",
+        "url": "https://lichess.org/study/9VqV4djo/aawlgPVH",
+        "task": "Open chapters 3–6. Defend after 1.e4 e5 2.Qh5 Nc6 3.Bc4. Compare 3...g6 and 3...Nf6. Also trace 1.f3 e5 2.g4 Qh4#.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "15",
+      "level": 1,
+      "optional": false,
+      "topic": "Your first online game",
+      "goal": "Start a rapid game and understand the increment.",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=W2aKgTRjni0",
+        "title": "Challenge a Friend on Lichess! A Quick Tutorial",
+        "channel": "Better Chess Training",
+        "language": "en",
+        "focus": "Use the challenge walkthrough. The task supplies the clock settings."
+      },
+      "practice": {
+        "title": "Play a rapid game",
+        "url": "https://lichess.org/",
+        "task": "On Lichess choose 15+10 under Quick pairing or challenge a friend. Start with 15 minutes and gain ten seconds per move. Play unaided. Save the game link.",
+        "kind": "play"
+      }
+    },
+    {
+      "id": "16",
+      "level": 1,
+      "optional": false,
+      "topic": "Checkmate with king and queen",
+      "goal": "Reduce the defender’s space without causing stalemate.",
+      "video": {
+        "title": "How to checkmate with a King and a Queen - Step by step process that works every time!",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=1cBb010-yo4",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Queen mate",
+        "url": "https://lichess.org/practice/checkmates/practicestnampiececheckmatesi/BJy6fEDf/U3r4wkFn",
+        "task": "Mate from two starting positions without hints. Keep the defender a legal move until the final check.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "17",
+      "level": 1,
+      "optional": false,
+      "topic": "Checkmate with king and rook",
+      "goal": "Use king support to push the opposing king to the edge.",
+      "video": {
+        "title": "How to checkmate with a Rook and King - King and Rook Endgame checkmate",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=wVSCgbKa1ZM",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Rook mate",
+        "url": "https://lichess.org/practice/checkmates/practicestnampiececheckmatesi/BJy6fEDf/VeKiltmx",
+        "task": "Deliver mate twice from different starts. Repeat with the colours reversed.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "18",
+      "level": 1,
+      "optional": false,
+      "topic": "Review your first game",
+      "goal": "Read basic notation and find the first avoidable mistake.",
+      "video": {
+        "title": "The Language of Chess | How to Play Chess",
+        "channel": "Chess.com",
+        "url": "https://www.youtube.com/watch?v=XlxDsTzUqbY",
+        "language": "en",
+        "focus": "The video teaches notation. Use the task for your first review."
+      },
+      "practice": {
+        "title": "Analysis board — check an alternative",
+        "url": "https://lichess.org/analysis",
+        "task": "Replay ten half-moves of a finished game. Write down one surprise, one safer move and the reply before checking with an engine.",
+        "kind": "analysis"
+      }
+    },
+    {
+      "id": "19",
+      "level": 2,
+      "optional": false,
+      "topic": "How to solve a puzzle",
+      "goal": "List checks, captures and threats before touching a piece.",
+      "video": {
+        "title": "3 Step Process to Solve Chess Problems/Puzzles!",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=T3lvEYVxcxc",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Mate in 1",
+        "url": "https://lichess.org/training/mateIn1",
+        "task": "Solve five familiar mates. Say the entire solution before moving and explain why no reply works.",
+        "kind": "training"
+      }
+    },
+    {
+      "id": "20",
+      "level": 2,
+      "optional": false,
+      "topic": "See three half-moves ahead",
+      "goal": "Picture your move, the reply and your next move.",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=WSHBceKlJiY",
+        "title": "How to Improve your Chess Visualization? | Part 1 in 2D | Chess Vision and Calculation Training",
+        "channel": "Chessfactor",
+        "language": "en",
+        "focus": "Begin with the simplest exercise."
+      },
+      "practice": {
+        "title": "Visualization Exercises — Basic Linear Visualization",
+        "url": "https://lichess.org/study/jftL3ptX/ojf8DuB4",
+        "task": "Use five short lines. Name the changed squares and rebuild the final position correctly in four.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "21",
+      "level": 2,
+      "optional": false,
+      "topic": "Counting exchanges",
+      "goal": "Calculate legal recaptures in order and value what remains.",
+      "video": {
+        "title": "Learn to Count: Chess Rules for Beginners | ChessKid",
+        "channel": "ChessKid",
+        "url": "https://www.youtube.com/watch?v=HE1r0rHkxG8",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Combat",
+        "url": "https://lichess.org/learn#/9",
+        "task": "Use Combat. For each capture, predict the final balance. Compare two capture orders and count only legal replies.",
+        "kind": "learn"
+      }
+    },
+    {
+      "id": "22",
+      "level": 2,
+      "optional": false,
+      "topic": "Forks and double attacks",
+      "goal": "Create two threats and test whether the attacker is safe.",
+      "video": {
+        "title": "All About Forks | Kids' Class - GM Ben Finegold",
+        "channel": "Saint Louis Chess Club",
+        "url": "https://www.youtube.com/watch?v=51vnCWXXLGc",
+        "language": "en",
+        "focus": "Start with a single knight fork before studying other pieces."
+      },
+      "practice": {
+        "title": "The Fork",
+        "url": "https://lichess.org/practice/fundamental-tactics/practicestnamthefork/Qj281y1p",
+        "task": "Try five direct forks. Find both targets and ask whether the forking piece can be taken.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "23",
+      "level": 2,
+      "optional": false,
+      "topic": "Pins",
+      "goal": "Distinguish absolute and relative pins by checking legality.",
+      "video": {
+        "title": "Absolute & Relative Pins | Kids' Class - GM Ben Finegold",
+        "channel": "Saint Louis Chess Club",
+        "url": "https://www.youtube.com/watch?v=ahKe1szdtR0",
+        "language": "en",
+        "focus": "Use one absolute and one relative pin."
+      },
+      "practice": {
+        "title": "The Pin",
+        "url": "https://lichess.org/practice/fundamental-tactics/practicestnamthepin/9ogFv8Ac",
+        "task": "Solve five examples. With White Ke1 and Re2 against Black Kh8 and Re8, compare Rd2, Re5 and Rxe8+. Only Rd2 is illegal.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "24",
+      "level": 2,
+      "optional": false,
+      "topic": "Skewers",
+      "goal": "Drive the front target away and win the piece behind it.",
+      "video": {
+        "title": "The Skewer | Chess Tactics | ChessKid",
+        "channel": "ChessKid",
+        "url": "https://www.youtube.com/watch?v=2KlDixnZMhM",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "The Skewer",
+        "url": "https://lichess.org/practice/fundamental-tactics/practicestnamtheskewer/tuoBxVE5",
+        "task": "Solve five examples. After the front piece moves, check that taking the second target is safe.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "25",
+      "level": 2,
+      "optional": false,
+      "topic": "Discovered attacks and double check",
+      "goal": "Move a blocker to uncover an attack and identify both checkers in a double check.",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=5hi8uS3XSpE",
+        "title": "Discovered Attacks | Chess Lesson for Intermediates",
+        "channel": "Soren Chess Coach",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Lichess Practice",
+        "url": "https://lichess.org/practice",
+        "task": "Under Fundamental tactics, do two Discovered Attacks and two Double Check exercises. Explain why a double check requires a king move.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "26",
+      "level": 2,
+      "optional": false,
+      "topic": "Removing the defender",
+      "goal": "Identify the target and calculate what happens when its guard disappears.",
+      "video": {
+        "title": "Chess Tactics: Removing the Defender",
+        "channel": "Chess.com",
+        "url": "https://www.youtube.com/watch?v=hoNzyPVHgOo",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Undermining",
+        "url": "https://lichess.org/practice/advanced-tactics/practicestnamundermining/udx042D6",
+        "task": "Try three direct Undermining examples. Calculate through the last recapture. Save multi-step sacrifices for later.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "27",
+      "level": 2,
+      "optional": false,
+      "topic": "Back-rank and ladder mates",
+      "goal": "Recognise a boxed-in king and coordinate heavy pieces.",
+      "video": {
+        "title": "The Top 23 Checkmate Patterns | Most Important Mating Patterns In Chess | Chess Tactics and Ideas",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=Bo93mIhnDz4",
+        "language": "en",
+        "focus": "3:08–5:12"
+      },
+      "practice": {
+        "title": "Checkmate Patterns I",
+        "url": "https://lichess.org/practice/checkmates/practicestnamcheckmatepatternsi/fE4k21MW",
+        "task": "Choose Back-Rank Mate under Checkmate Patterns I. In the practice list open Piece Checkmates I and choose Two rook mate for the ladder.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "28",
+      "level": 2,
+      "optional": false,
+      "topic": "Mate in two",
+      "goal": "Find a first move that mates against every legal reply.",
+      "video": {
+        "title": "Chess for Beginners with GM Ronen Har-Zvi (Checkmate in Two Moves) - 2013.12.05",
+        "channel": "Saint Louis Chess Club",
+        "url": "https://www.youtube.com/watch?v=jfhH9pLbf2o",
+        "language": "en",
+        "focus": "Use one straightforward example before the harder compositions."
+      },
+      "practice": {
+        "title": "Mate in 2",
+        "url": "https://lichess.org/training/mateIn2",
+        "task": "List all legal replies before moving. Prove four of five mates, including the final move against each defence.",
+        "kind": "training"
+      }
+    },
+    {
+      "id": "29",
+      "level": 2,
+      "optional": false,
+      "topic": "Development and tempo",
+      "goal": "Recognise when a second move with the same piece is justified.",
+      "video": {
+        "title": "35 Vital Chess Principles | Opening, Middlegame, and Endgame Principles - Chess Strategy and Ideas",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=nXyJdetptXg",
+        "language": "en",
+        "focus": "Opening examples only."
+      },
+      "practice": {
+        "title": "The Opening Principles",
+        "url": "https://lichess.org/study/Na0m7JU5",
+        "task": "Use chapters 5–6, then play one rapid game. Explain every repeated piece move in the first ten moves.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "30",
+      "level": 2,
+      "optional": false,
+      "topic": "Recognising opening traps",
+      "goal": "Spot the opponent’s idea before accepting a tempting offer.",
+      "video": {
+        "title": "Chess for Beginners with GM Yasser Seirawan (Legal's Mate) - 2014.02.23",
+        "channel": "Saint Louis Chess Club",
+        "url": "https://www.youtube.com/watch?v=CYqwTXWQbvk",
+        "language": "en",
+        "focus": "Use Legal’s Mate to test a relative pin."
+      },
+      "practice": {
+        "title": "Opening Traps",
+        "url": "https://lichess.org/study/RpEe1WrQ",
+        "task": "Play the defender in chapters 4–6. Pause before each trap and find a safe alternative.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "31",
+      "level": 2,
+      "optional": false,
+      "topic": "Your starter repertoire",
+      "goal": "Use the Italian when available, meet 1.e4 with ...e5 and play a Queen’s Gambit Declined setup when offered.",
+      "video": {
+        "title": "3 Chess Openings for White - For Beginners!",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=2uc_m_YGLyA",
+        "language": "en",
+        "focus": "The video teaches White’s choices. Use the study to practise both Black replies."
+      },
+      "practice": {
+        "title": "An opening repertoire for improvement-oriented beginners",
+        "url": "https://lichess.org/study/Ff3EZrKO",
+        "task": "Use chapter 3 as White for 1.e4 e5 2.Nf3 Nc6 3.Bc4. As Black use chapter 12 for 1.d4 d5 2.c4 e6 and chapter 13 for 1.e4 e5 2.Nf3 Nc6. Explain one plan per line.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "32",
+      "level": 2,
+      "optional": false,
+      "topic": "Pawn races and the square rule",
+      "goal": "Decide if a king can catch an unobstructed passed pawn.",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=XLOzK5gnjwI",
+        "title": "Understanding \"The Square of the Pawn\" Rule | Endgame Lesson | Beginner Level | IM Andrey Ostrovskiy",
+        "channel": "Chessfactor",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Passed Pawns",
+        "url": "https://lichess.org/study/hDLpehmR/eKSzrDYo",
+        "task": "Use chapters 5–6. Predict five races. Reverse the turn and include a pawn that can still move two squares.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "33",
+      "level": 2,
+      "optional": false,
+      "topic": "King activity and opposition",
+      "goal": "Use the king to help a pawn advance and recognise direct opposition.",
+      "video": {
+        "title": "What's \"Opposition\" in chess?  And why does it matter?",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=52y-iy48UoY",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Opposition",
+        "url": "https://lichess.org/practice/pawn-endgames/practicestnamopposition/A4ujYOer",
+        "task": "Start with Direct Opposition. Replay the position with the other player to move and explain which king must give way.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "34",
+      "level": 2,
+      "optional": false,
+      "topic": "Winning with extra material",
+      "goal": "Trade safely and keep enough material to win.",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=i_G6v8EPWvE",
+        "title": "Turning Advantage Into Victory: Why Simplify When Up Material?",
+        "channel": "LionChess - Chess Coaching",
+        "language": "en",
+        "focus": "0:13–1:08 first. Return to the puzzle at 4:03."
+      },
+      "practice": {
+        "title": "How to Win Winning Positions — The Trade Down Principle Introduction",
+        "url": "https://lichess.org/study/I9YbUAV8/1iWapNcR",
+        "task": "Use chapters 3–4. Before trading, name what remains. Then play a rook-up position to mate twice.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "35",
+      "level": 2,
+      "optional": false,
+      "topic": "Managing the rapid clock",
+      "goal": "Use the increment and spend time on important decisions.",
+      "video": {
+        "title": "How To Avoid Time Trouble | Chess Tips & Tricks",
+        "channel": "GM Huschenbeth",
+        "url": "https://www.youtube.com/watch?v=TymWmkNHZx8",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Play a rapid game",
+        "url": "https://lichess.org/",
+        "task": "Play two 15+10 games. After each, recall one rushed choice and one justified long think. Set one change for game three.",
+        "kind": "play"
+      }
+    },
+    {
+      "id": "36",
+      "level": 2,
+      "optional": false,
+      "topic": "Learning from your games",
+      "goal": "Find a recurring mistake and practise a better decision.",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=U18hv3l9Aqs",
+        "title": "How to Analyze Your Chess Games",
+        "channel": "GM Akash Ganesan",
+        "language": "en",
+        "focus": "Focus on the engine-free review."
+      },
+      "practice": {
+        "title": "Analysis board — check an alternative",
+        "url": "https://lichess.org/analysis",
+        "task": "Replay two completed games without an engine. Record a missed reply and an alternative in each. Revisit them after two days.",
+        "kind": "analysis"
+      }
+    },
+    {
+      "id": "37",
+      "level": 3,
+      "optional": false,
+      "topic": "A thinking process for every move",
+      "goal": "Compare a forcing move and a quiet move against the opponent’s best reply.",
+      "video": {
+        "title": "How to Choose Candidate Moves | Chess Middlegames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=5rEqhhYYOrQ",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Checks, Captures, Threats",
+        "url": "https://lichess.org/study/dxVT98YD",
+        "task": "Use chapters 1–5. Compare two moves each time, including a quiet move. Identify the threat and strongest reply before deciding.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "38",
+      "level": 3,
+      "optional": false,
+      "topic": "Calculation and visualisation",
+      "goal": "Track three to five half-moves without moving pieces.",
+      "video": {
+        "title": "Train your Calculation and Visualisation with Me!",
+        "channel": "ChessCoach Andras",
+        "url": "https://www.youtube.com/watch?v=1V-zUTKocLM",
+        "language": "en",
+        "focus": "Calculate one line at a time."
+      },
+      "practice": {
+        "title": "Visualization Exercises — Basic Linear Visualization",
+        "url": "https://lichess.org/study/jftL3ptX/ojf8DuB4",
+        "task": "Use chapter 2 with fresh lines, then try chapter 5. Rebuild four of five final boards and identify one remaining threat.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "39",
+      "level": 3,
+      "optional": false,
+      "topic": "Evaluate the resulting position",
+      "goal": "Compare material, king safety, activity and threats after a line.",
+      "video": {
+        "title": "How to Evaluate a Position | Chess Middlegames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=NXsXKIMqSVE",
+        "language": "en",
+        "focus": "Use one evaluation example, then try a fresh position."
+      },
+      "practice": {
+        "title": "Position Evaluation/Finding a Plan — Position Evaluation (1)",
+        "url": "https://lichess.org/study/7vOP2VfZ/FLGY64g5",
+        "task": "Use chapters 1–4. Compare the result of two candidate lines. Give a verdict before looking at the next move.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "40",
+      "level": 3,
+      "optional": false,
+      "topic": "Deflection and attraction",
+      "goal": "Distinguish chasing a defender away from drawing a target onto a square.",
+      "video": {
+        "title": "Chess lesson # 38: Decoy vs Deflection | Chess tactics with National Master Robert Ramirez",
+        "channel": "NM Robert Ramirez",
+        "url": "https://www.youtube.com/watch?v=9cwNsRA3txY",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Lichess Practice",
+        "url": "https://lichess.org/practice",
+        "task": "Under Advanced tactics, solve three Deflection and three Attraction examples. Identify the abandoned duty or destination.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "41",
+      "level": 3,
+      "optional": false,
+      "topic": "Overloading and X-rays",
+      "goal": "Find a defender with two jobs and trace an attack through another piece.",
+      "video": {
+        "title": "ALL Chess Tactics Explained |Chess Strategy, Moves, Ideas & Basics for Beginners| How to Play Chess",
+        "channel": "Chess Talk",
+        "url": "https://www.youtube.com/watch?v=E4F77emUnqQ",
+        "language": "en",
+        "focus": "4:58–5:35 and 7:13–8:07"
+      },
+      "practice": {
+        "title": "Lichess Practice",
+        "url": "https://lichess.org/practice",
+        "task": "Under Fundamental tactics, open Overloaded Pieces and X-Ray. Solve three of each and explain the hidden line or second duty.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "42",
+      "level": 3,
+      "optional": false,
+      "topic": "In-between moves and desperados",
+      "goal": "Find a stronger interruption before recapturing or losing a piece.",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=W1gWHIpQNVU",
+        "title": "All The Chess Tactics You NEED To Know",
+        "channel": "Chess.com",
+        "language": "en",
+        "focus": "11:39–12:35"
+      },
+      "practice": {
+        "title": "Lichess Practice",
+        "url": "https://lichess.org/practice",
+        "task": "Solve two Zwischenzug tasks under Fundamental tactics and two Desperado tasks under Advanced tactics. Count the final material.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "43",
+      "level": 3,
+      "optional": false,
+      "topic": "Trapping and rescuing pieces",
+      "goal": "Remove safe exits and test counter-threats before declaring a trap.",
+      "video": {
+        "title": "Restraining and Trapping Bad Pieces | Chess Middlegames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=eYF_GN3JNVE",
+        "language": "en",
+        "focus": "Start with one example of restricting a piece."
+      },
+      "practice": {
+        "title": "Trapped piece",
+        "url": "https://lichess.org/training/trappedPiece",
+        "task": "Solve five traps. Rewind two and look for an escape, exchange or stronger threat.",
+        "kind": "training"
+      }
+    },
+    {
+      "id": "44",
+      "level": 3,
+      "optional": false,
+      "topic": "Four more mating patterns",
+      "goal": "Recognise Anastasia’s, Boden’s, Opera and smothered mate.",
+      "video": {
+        "title": "The Top 23 Checkmate Patterns | Most Important Mating Patterns In Chess | Chess Tactics and Ideas",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=Bo93mIhnDz4",
+        "language": "en",
+        "focus": "12:44–13:29, 14:43–15:21, 18:56–19:29 and 21:39 onward"
+      },
+      "practice": {
+        "title": "Lichess Practice",
+        "url": "https://lichess.org/practice",
+        "task": "Choose Checkmate Patterns I for Anastasia and smothered mate, II for Boden and III for Opera. Explain which escape squares are blocked.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "45",
+      "level": 3,
+      "optional": false,
+      "topic": "Piece activity and coordination",
+      "goal": "Find the least effective piece and give it a useful job.",
+      "video": {
+        "title": "How to Improve Pieces | Chess Middlegames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=eD2XnXvwvDo",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Interactive Middlegame Guide: 16 Essentials",
+        "url": "https://lichess.org/study/SBBW0Svq",
+        "task": "Use chapter 2. Choose a destination and route, then test the opponent’s reply before revealing the move.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "46",
+      "level": 3,
+      "optional": false,
+      "topic": "King safety",
+      "goal": "Compare closing a line, making an escape square and exchanging an attacker.",
+      "video": {
+        "title": "Master Tips To Defend In Chess - 10 Ways To Defend - How To Defend Your King In Chess, Chess Defense",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=XUTsWcWyYnw",
+        "language": "en",
+        "focus": "8:30–11:20"
+      },
+      "practice": {
+        "title": "Defensive move",
+        "url": "https://lichess.org/training/defensiveMove",
+        "task": "Find a defence in five positions. Explain what the opponent threatened before solving. Some problems may need tactics.",
+        "kind": "training"
+      }
+    },
+    {
+      "id": "47",
+      "level": 3,
+      "optional": false,
+      "topic": "Attacking an uncastled king",
+      "goal": "Open the centre only when development and king safety justify it.",
+      "video": {
+        "title": "Attacking the Uncastled King | Chess Middlegames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=ECVr3AxWaUQ",
+        "language": "en",
+        "focus": "Use one example in which the central files open."
+      },
+      "practice": {
+        "title": "101 Winning Chess Strategies (Opening)",
+        "url": "https://lichess.org/study/XKDjVYhd/BcwQYxQh",
+        "task": "Use Strategy 1. Stop before the centre opens. Compare the pawn break with developing another piece.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "48",
+      "level": 3,
+      "optional": false,
+      "topic": "Unfamiliar openings",
+      "goal": "Answer the threat before trying to punish an unusual move.",
+      "video": {
+        "title": "6 Tips To CRUSH Strange Openings",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=qgRzIKRGJag",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Analysis board — check an alternative",
+        "url": "https://lichess.org/analysis",
+        "task": "Replay three unfamiliar openings from your games. Give a safe developing reply to each. Check whether any move was truly a mistake.",
+        "kind": "analysis"
+      }
+    },
+    {
+      "id": "49",
+      "level": 3,
+      "optional": false,
+      "topic": "Fundamental endgame principles",
+      "goal": "Activate the king, create a passer and evaluate exchanges.",
+      "video": {
+        "title": "3 Chess Endgame Principles You Need To Know!",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=DpFABAfduQg",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "The art of endgames",
+        "url": "https://lichess.org/study/hgfvYYmV",
+        "task": "Start with chapters 2–4. Name a safe king route or a concrete reason to wait. Check your plan against the reply.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "50",
+      "level": 3,
+      "optional": false,
+      "topic": "King and pawn against king",
+      "goal": "Reach key squares and recognise the rook-pawn exception.",
+      "video": {
+        "title": "King and Pawn Versus King | Chess Endgames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=CJOiJzsKECQ",
+        "language": "en",
+        "focus": "6:07–13:51 and 18:37–24:45"
+      },
+      "practice": {
+        "title": "Key Squares",
+        "url": "https://lichess.org/practice/pawn-endgames/practicestnamkeysquares/xebrDvFe",
+        "task": "Play one win and one draw from each side. Compare White Kb6 and Pa6 against Black Ka8. Explain why 1.a7 is stalemate.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "51",
+      "level": 3,
+      "optional": false,
+      "topic": "Defending a difficult position",
+      "goal": "Choose active defence, simplification or a concrete saving resource.",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=fx-DZIjYGgI",
+        "title": "How to Defend in Chess (5 Rules That Save Games)",
+        "channel": "FM ChessTrainer International",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Defensive move",
+        "url": "https://lichess.org/training/defensiveMove",
+        "task": "Try five fresh defensive positions. Compare two replies before solving and state whether the position is saved or merely improved.",
+        "kind": "training"
+      }
+    },
+    {
+      "id": "52",
+      "level": 3,
+      "optional": false,
+      "topic": "Chess psychology",
+      "goal": "Recover after an error and know when to stop playing.",
+      "video": {
+        "title": "Defeat Chess Tilt",
+        "channel": "Pietro Checkmate",
+        "url": "https://www.youtube.com/watch?v=AfdQZqUimCg",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Play a rapid game",
+        "url": "https://lichess.org/",
+        "task": "Before a rapid game choose a stopping rule. After a mistake pause, name the next threat and play on. Review your response afterwards.",
+        "kind": "play"
+      }
+    },
+    {
+      "id": "53",
+      "level": 4,
+      "optional": false,
+      "topic": "Clearance and interference",
+      "goal": "Open a line for your own piece or block the connection between two enemy pieces.",
+      "video": {
+        "title": "ALL Chess Tactics Explained |Chess Strategy, Moves, Ideas & Basics for Beginners| How to Play Chess",
+        "channel": "Chess Talk",
+        "url": "https://www.youtube.com/watch?v=E4F77emUnqQ",
+        "language": "en",
+        "focus": "4:30–4:58 and 12:25–13:06"
+      },
+      "practice": {
+        "title": "Lichess Practice",
+        "url": "https://lichess.org/practice",
+        "task": "Under Advanced tactics, solve three Clearance and three Interference tasks. Point out the exact line that changed.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "54",
+      "level": 4,
+      "optional": false,
+      "topic": "Combining tactical ideas",
+      "goal": "Explain how one tactic makes another possible.",
+      "video": {
+        "title": "Chess lesson # 25: Taking your game to the next level with Tactical  Combinations | Chess tactics",
+        "channel": "NM Robert Ramirez",
+        "url": "https://www.youtube.com/watch?v=o4N-woO5Uvs",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Tactics: The Essence of Chess",
+        "url": "https://lichess.org/study/xXFrUvdn",
+        "task": "Open Combinations, then Training Puzzles. Find three lines with two distinct ideas. Predict the defence and name the second tactic.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "55",
+      "level": 4,
+      "optional": false,
+      "topic": "Reading pawn structures",
+      "goal": "Identify chains, islands, backward pawns, isolated pawns and passers.",
+      "video": {
+        "title": "Pawn Structure Principles - Full Guide With Timestamps",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=kZH_WKuqh5c",
+        "language": "en",
+        "focus": "0:06–9:30"
+      },
+      "practice": {
+        "title": "Pawn Structure — Pawn weaknesses",
+        "url": "https://lichess.org/study/8moQgA76/d5krQ1Ho",
+        "task": "Mark two possible targets and decide if either can be attacked. Identify a benefit of one apparent weakness.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "56",
+      "level": 4,
+      "optional": false,
+      "topic": "Pawn tension and breaks",
+      "goal": "Compare pushing, capturing and waiting before changing the centre.",
+      "video": {
+        "title": "When and Why to Use PAWN BREAKS!",
+        "channel": "LionChess - Chess Coaching",
+        "url": "https://www.youtube.com/watch?v=MIrJMhHYEAk",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Pawn Breaks",
+        "url": "https://lichess.org/study/9ZEmt0TH",
+        "task": "Use chapters 1–4. Compare keeping tension with breaking immediately or preparing the break. Who gets the new open line?",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "57",
+      "level": 4,
+      "optional": false,
+      "topic": "Weak squares and outposts",
+      "goal": "Check access, enemy pawn challenges and the piece’s role on arrival.",
+      "video": {
+        "title": "Weak Squares and Outposts | Chess Middlegames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=jEehFvnO3ZA",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Lesson: Outposts",
+        "url": "https://lichess.org/study/2Rbf92D1",
+        "task": "Work through the three Find the Outpost examples. Explain whether the opponent can challenge the square and what your piece will do there.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "58",
+      "level": 4,
+      "optional": false,
+      "topic": "Open files and the seventh rank",
+      "goal": "Turn file control into an entry square or a concrete target.",
+      "video": {
+        "title": "The Power of Controlling Open Files | Chess Middlegames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=mJm2LkFJSqI",
+        "language": "en",
+        "focus": "Start with the first file-control example. The drill adds infiltration."
+      },
+      "practice": {
+        "title": "Open file - Best place for rooks — What is an open file",
+        "url": "https://lichess.org/study/retPVozQ/AgsWteGU",
+        "task": "Start with chapters 4–8. Compare doubling rooks and contesting a file. Trace a route to the seventh rank and identify a target.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "59",
+      "level": 4,
+      "optional": false,
+      "topic": "Bishop or knight?",
+      "goal": "Judge a minor piece by mobility, pawn colour and play on both wings.",
+      "video": {
+        "title": "When Is a Knight Better Than a Bishop (and Vice-versa) Chess Lesson # 74",
+        "channel": "NM Robert Ramirez",
+        "url": "https://www.youtube.com/watch?v=lghz8FeYVXQ",
+        "language": "en",
+        "focus": "16:45–23:12"
+      },
+      "practice": {
+        "title": "Good Knight vs. Bad Bishop - MCC Lecture 4/10/2025",
+        "url": "https://lichess.org/study/ChPog5vP",
+        "task": "Use chapters 3–4. Choose the better minor piece before seeing the next move. Find a manoeuvre that could change the verdict.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "60",
+      "level": 4,
+      "optional": false,
+      "topic": "Space and restriction",
+      "goal": "Use extra space to regroup and recognise the opponent’s freeing break.",
+      "video": {
+        "title": "Space Advantage | Chess Middlegames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=t81S1wLUOcU",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Space advantage- How to use it with Garry Kasparov",
+        "url": "https://lichess.org/study/SU0BmRCY/D54ejPqf",
+        "task": "Pause three times in the model game. Find a regrouping move for one side and a freeing move for the other.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "61",
+      "level": 4,
+      "optional": false,
+      "topic": "Choosing exchanges",
+      "goal": "Compare the pieces and pawn structure that would remain after a trade.",
+      "video": {
+        "title": "Trading Pieces | Chess Middlegames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=6BdxKQvtbbg",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "The Art of Trading Pieces",
+        "url": "https://lichess.org/study/V31HCzrh",
+        "task": "Start with chapters 5–7. Predict three decisions and reject a tempting trade. Show what would go wrong.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "62",
+      "level": 4,
+      "optional": false,
+      "topic": "From evaluation to a plan",
+      "goal": "Turn an evaluation into a target, a route and a reply to resistance.",
+      "video": {
+        "title": "Creating Strategic Plans | Chess Middlegames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=9PrGtLmfsnQ",
+        "language": "en",
+        "focus": "Use one worked example before trying the positional exercises."
+      },
+      "practice": {
+        "title": "Positional Puzzles",
+        "url": "https://lichess.org/study/LCrekSjc",
+        "task": "For five positions name the target, suggest two moves and explain the opponent’s strongest response.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "63",
+      "level": 4,
+      "optional": false,
+      "topic": "Preventing an opponent’s plan",
+      "goal": "Recognise the opponent’s ideal next move and decide whether to stop it.",
+      "video": {
+        "title": "Prophylaxis | Chess Middlegames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=QgMVXBDJbZg",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Prophylaxis exercises — Exercise 1",
+        "url": "https://lichess.org/study/UXVPcUOZ/r2j4ju6o",
+        "task": "Give the opponent a free move in your head. Compare preventing it with creating a stronger threat in four examples.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "64",
+      "level": 4,
+      "optional": false,
+      "topic": "Attacking a castled king",
+      "goal": "Check attacker numbers, open lines and flight squares before committing.",
+      "video": {
+        "title": "Attacking The Castled King Tactics! Concepts + Examples of Checkmating Your Opponent's Castled King",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=Yh3g6Nx8Nz8",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Kingside attack",
+        "url": "https://lichess.org/training/kingsideAttack",
+        "task": "Solve five attacks. Rewind two and find the defender’s last chance to stop the attack before it starts.",
+        "kind": "training"
+      }
+    },
+    {
+      "id": "65",
+      "level": 4,
+      "optional": false,
+      "topic": "Opening plans from model games",
+      "goal": "Connect the first moves of an opening to the middlegame plan.",
+      "video": {
+        "title": "Master the Opening Through Model Games",
+        "channel": "ChessCoach Andras",
+        "url": "https://www.youtube.com/watch?v=sy81Vmvx7BI",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "How to play the Italian",
+        "url": "https://lichess.org/study/tNLu9LfW/iLHvp3sO",
+        "task": "Use the Italian example in chapter 8. Predict three decisions and try one plan in your next game.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "66",
+      "level": 4,
+      "optional": false,
+      "topic": "Outside passed pawns",
+      "goal": "Use a distant passer to draw the enemy king away from the other wing.",
+      "video": {
+        "title": "Chess Endgame Training #1 — Outside Passed Pawns (Pawn Endgame)",
+        "channel": "Robert Plunkett's Chess Lab",
+        "url": "https://www.youtube.com/watch?v=9-lyGFZpPLk",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Passed Pawns",
+        "url": "https://lichess.org/study/hDLpehmR/eKSzrDYo",
+        "task": "Use chapters 7–8. Calculate the king route on the other wing before pushing. Reverse colours and explain the defensive plan.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "67",
+      "level": 4,
+      "optional": false,
+      "topic": "Pawn breakthroughs",
+      "goal": "Sacrifice a pawn to create a decisive passed pawn.",
+      "video": {
+        "title": "Pawn Breakthroughs | Principles of Chess Endgames | GM Naroditsky",
+        "channel": "Daniel Naroditsky",
+        "url": "https://www.youtube.com/watch?v=iyl_vVXeFuI",
+        "language": "en",
+        "focus": "Watch one basic breakthrough. Use the three-pawn drill to test it."
+      },
+      "practice": {
+        "title": "Pawn Endgames — 3 pawns versus three pawns",
+        "url": "https://lichess.org/study/SOK8dxKN/hcqe5jTP",
+        "task": "On the three-versus-three position, calculate both captures and one king move before playing. Trace each race to promotion.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "68",
+      "level": 4,
+      "optional": false,
+      "topic": "Active rooks",
+      "goal": "Compare a rook attacking pawns with a passive rook tied to their defence.",
+      "video": {
+        "title": "Rook Endgames Crash Course - Rook & Pawn Endings - Fundamentals of Rook Endgames - Tips and Tricks",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=nR8ULRlk9HA",
+        "language": "en",
+        "focus": "Focus on cutting off the king and attacking pawn weaknesses."
+      },
+      "practice": {
+        "title": "Rook Endgame Principles",
+        "url": "https://lichess.org/study/T3dyZgv7/I4hv4YwY",
+        "task": "Use chapters 1–4. Compare active and passive rooks, find an entry square and try cutting off the king.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "69",
+      "level": 4,
+      "optional": false,
+      "topic": "The Philidor defence",
+      "goal": "Hold a rook ending by cutting off the attacking king and switching to checks at the right moment.",
+      "video": {
+        "title": "Philidor Position - Rook and Pawn Endgames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=qftbzl1dZws",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Philidor Position",
+        "url": "https://lichess.org/practice/rook-endgames/practicestnambasicrookendgames/pqUSUw8Y/CvqYotss",
+        "task": "Defend twice without hints. Explain when to stop guarding the third rank and begin checking from behind.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "70",
+      "level": 4,
+      "optional": false,
+      "topic": "The Lucena position",
+      "goal": "Use a rook bridge to shield the king from checks and promote.",
+      "video": {
+        "title": "Lucena Position – Rook and Pawn Endgames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=VOVCZbJAdTU",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Lucena - The Bridge",
+        "url": "https://lichess.org/practice/rook-endgames/practicestnambasicrookendgames/pqUSUw8Y/tAcIEIbG",
+        "task": "Win twice without hints. Change the file when the same setup still works and explain which checks the bridge prevents.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "71",
+      "level": 5,
+      "optional": false,
+      "topic": "Disciplined calculation",
+      "goal": "Compare two candidate trees against the strongest defence before choosing.",
+      "video": {
+        "title": "How to Calculate Variations | Chess Middlegames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=pEsA1eB8RBI",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Lesson 10: CALCULATION - The TRC Method (1)",
+        "url": "https://lichess.org/study/9ZTWnUGr",
+        "task": "Use the two exercises after the worked example. Write two candidates, a best defence and your final evaluation for each before checking.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "72",
+      "level": 5,
+      "optional": false,
+      "topic": "Counter-tactics and active defence",
+      "goal": "Check whether a forcing reply really neutralises the threat.",
+      "video": {
+        "title": "Active Defense and Counterattack | Chess Middlegames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=aYKuiZ7D4nw",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Counter Check",
+        "url": "https://lichess.org/practice/advanced-tactics/practicestnamcountercheck/CgjKPvxQ",
+        "task": "Solve five Counter Check problems. Before every move verify that your own king is safe and compare a quiet alternative.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "73",
+      "level": 5,
+      "optional": false,
+      "topic": "Sacrificing for the initiative",
+      "goal": "Compare material with development, activity and time to attack.",
+      "video": {
+        "title": "Sacrificing Pawns for the Initiative | Chess Middlegames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=Kr7dpw2zcXA",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Analysis board — check an alternative",
+        "url": "https://lichess.org/analysis",
+        "task": "Replay 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.b4. Compare 4...Bxb4 5.c3 with 4...Bb6. List what White gains and the cost.",
+        "kind": "analysis"
+      }
+    },
+    {
+      "id": "74",
+      "level": 5,
+      "optional": false,
+      "topic": "Testing the Greek Gift",
+      "goal": "Decide when a bishop sacrifice on h7 or h2 works and when it fails.",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=zshnyII-KGo",
+        "title": "The Greek Gift: When Bxh7+ Actually Works | Chess Tactics | Aniket Kathpal",
+        "channel": "Chess with Aniket",
+        "language": "en",
+        "focus": "Start at 2:52. Compare one successful sacrifice with a failed one."
+      },
+      "practice": {
+        "title": "Greek Gift",
+        "url": "https://lichess.org/practice/advanced-tactics/practicestnamgreekgift/s5pLU7Of",
+        "task": "Compare accepting and declining the sacrifice in three examples. Change one defender’s position and recalculate before sacrificing again.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "75",
+      "level": 5,
+      "optional": false,
+      "topic": "The isolated queen’s pawn",
+      "goal": "Plan for both sides of an isolated central pawn.",
+      "video": {
+        "title": "Isolated Pawn Positions | Chess Middlegames",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=LV0vbgeRVtY",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Isolated Queen Pawn: Middlegame Plans",
+        "url": "https://lichess.org/study/aYVYS2W0",
+        "task": "Use chapters 2–3. Find the freeing advance and the defender’s blockade. Decide which side benefits from exchanges.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "76",
+      "level": 5,
+      "optional": false,
+      "topic": "Playing a locked centre",
+      "goal": "Recognise a French-style pawn chain and choose where to attack it.",
+      "video": {
+        "title": "Understanding the French Pawn Structure - The Amateur's Mind",
+        "channel": "ChessCoach Andras",
+        "url": "https://www.youtube.com/watch?v=ILN107wr9ZM",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Pawn Breaks · French Advance",
+        "url": "https://lichess.org/study/6sfI61KW/KqqtpcJ3",
+        "task": "In the Advance French example, compare pressure on d4 with a break against e5. Explain White’s counterplay and Black’s timing.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "77",
+      "level": 5,
+      "optional": false,
+      "topic": "Converting a difficult advantage",
+      "goal": "Remove the opponent’s counterplay before converting a winning position.",
+      "video": {
+        "title": "Why Stopping Counterplay Is So Important",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=Bb2QLmdlsWk",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "How to Win Winning Positions",
+        "url": "https://lichess.org/study/I9YbUAV8/E66o3Reg",
+        "task": "Open chapters 25–26 on counterplay and king safety. Predict the opponent’s best resource, prevent it and play out one win.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "78",
+      "level": 5,
+      "optional": false,
+      "topic": "Saving difficult positions",
+      "goal": "Separate a guaranteed saving line from a practical chance requiring a mistake.",
+      "video": {
+        "title": "10 Ways To Save The Game In Chess",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=BnOw3gMgBOs",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Stalemate, Perpetual check, Threefold repetition",
+        "url": "https://lichess.org/study/feh6YY6d",
+        "task": "Use chapters 1–4. Find a forced draw and explain the difference from a trap. In a lost game of your own, show the refutation of a last trick.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "79",
+      "level": 5,
+      "optional": false,
+      "topic": "Practical rook endings",
+      "goal": "Choose active checks, king placement and rook routes with several pawns.",
+      "video": {
+        "title": "A Rook Endgame Lesson with Akiba Rubinstein",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=IK4_MdGa-6E",
+        "language": "en",
+        "focus": "Pause at the first transition into the rook ending."
+      },
+      "practice": {
+        "title": "Practical Rook Endings",
+        "url": "https://lichess.org/practice/rook-endgames/practicestnampracticalrookendings/wS23j5Tm",
+        "task": "Try two positions from both sides. Explain whether checking distance or cutting off the king matters most.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "80",
+      "level": 5,
+      "optional": false,
+      "topic": "Bishop endings",
+      "goal": "Use bishop colour, pawn placement and the wrong-colour rook-pawn exception.",
+      "video": {
+        "title": "Bishop Endgames Crash Course - Bishop And Pawn Endings Fundamentals - Beginner and Intermediate Tips",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=JYM5IXK69i0",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Bishop endgame",
+        "url": "https://lichess.org/training/bishopEndgame",
+        "task": "Solve four bishop endings. Then consider White Kb6, Bc1, Pa6 against Black Ka8. Explain why the bishop cannot drive the king from a8.",
+        "kind": "training"
+      }
+    },
+    {
+      "id": "81",
+      "level": 5,
+      "optional": false,
+      "topic": "Knight endings",
+      "goal": "Plan knight routes, blockades and pawn races with precise move counts.",
+      "video": {
+        "title": "Knight Endgames Crash Course - Tips and Tricks For Using Knights - Basic Knight Ideas In Endings",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=Q0JWBcmVHsQ",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Knight endgame",
+        "url": "https://lichess.org/training/knightEndgame",
+        "task": "Solve four endings. Count the shortest route to a blockade and test whether a checking detour gains time.",
+        "kind": "training"
+      }
+    },
+    {
+      "id": "82",
+      "level": 5,
+      "optional": false,
+      "topic": "Rapid under pressure",
+      "goal": "Maintain your own decision routine when either player is short of time.",
+      "video": {
+        "title": "How to exploit your opponent's time trouble · Road to GM, Game 194",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=FAs3VWv_Ltw",
+        "language": "en",
+        "focus": "Focus on the clock-pressure decisions."
+      },
+      "practice": {
+        "title": "Play a rapid game",
+        "url": "https://lichess.org/",
+        "task": "Play two 15+10 games. Review one rushed decision and one justified long think. Identify a safer move you could find in ten seconds.",
+        "kind": "play"
+      }
+    },
+    {
+      "id": "83",
+      "level": 5,
+      "optional": false,
+      "topic": "Repair your repertoire",
+      "goal": "Fix a recurring problem in a line you actually meet.",
+      "video": {
+        "title": "How to learn chess openings in 4 simple steps",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=6unXAOExwgM",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Analysis board — check an alternative",
+        "url": "https://lichess.org/analysis",
+        "task": "Replay three games in the same opening. Find the first confusing move, choose one improvement and recall it after a week.",
+        "kind": "analysis"
+      }
+    },
+    {
+      "id": "84",
+      "level": 5,
+      "optional": false,
+      "topic": "Study a complete master game",
+      "goal": "Predict moves in an annotated game and compare plans.",
+      "video": {
+        "title": "\"The game of the Century\" ⎸Bobby Fischer's immortal at age 13 (vs Donald Byrne)",
+        "channel": "Hanging Pawns",
+        "url": "https://www.youtube.com/watch?v=fklAqPb0c9U",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Guess The Move: Classic Games",
+        "url": "https://lichess.org/study/WROs5G3a/FvH58neI",
+        "task": "Choose one of the classic games in chapters 2–5. Predict six decisions. Explain three disagreements and reuse one idea.",
+        "kind": "study"
+      }
+    },
+    {
+      "id": "85",
+      "level": 5,
+      "optional": false,
+      "topic": "Analyse three of your games",
+      "goal": "Find the cause of a mistake before consulting a computer.",
+      "video": {
+        "title": "How To Analyze Your Chess Games With A Computer (Chess Engine) To Learn From Your Mistakes!",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=xG7HT0PlQfQ",
+        "language": "en",
+        "focus": "Watch the engine demonstration only after the manual review."
+      },
+      "practice": {
+        "title": "Analysis board — check an alternative",
+        "url": "https://lichess.org/analysis",
+        "task": "Review three finished games unaided first. Write one alternative in each and use the engine last. Record the first point your calculation diverged.",
+        "kind": "analysis"
+      }
+    },
+    {
+      "id": "86",
+      "level": 5,
+      "optional": false,
+      "topic": "Your next training cycle",
+      "goal": "Use ten recent games to pick one weakness and plan two weeks of practice.",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Q99qsNBSxZw",
+        "title": "How to Create a Chess Training Plan that Works",
+        "channel": "Hanging Pawns",
+        "language": "en",
+        "focus": "Focus on identifying a weakness and setting a routine."
+      },
+      "practice": {
+        "title": "Healthy mix",
+        "url": "https://lichess.org/training",
+        "task": "Identify one recurring error. Use mixed puzzles as a baseline, save misses and retry them on days 1, 3 and 7. Check the same weakness in fresh games.",
+        "kind": "training"
+      }
+    },
+    {
+      "id": "X1",
+      "level": 3,
+      "optional": true,
+      "topic": "Two-bishop checkmate",
+      "goal": "Coordinate the bishops and king to force a bare king to the corner.",
+      "video": {
+        "title": "How to checkmate with 2 bishops - King and two bishops essential endgame.",
+        "channel": "Chess Vibes",
+        "url": "https://www.youtube.com/watch?v=91cXhK6qnAQ",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Two bishop mate",
+        "url": "https://lichess.org/practice/checkmates/practicestnampiececheckmatesii/Rg2cMBZ6/17sHdtD6",
+        "task": "Mate twice from different starts without hints. This is optional after lesson 52.",
+        "kind": "practice"
+      }
+    },
+    {
+      "id": "X2",
+      "level": 4,
+      "optional": true,
+      "topic": "Queen against a seventh-rank pawn",
+      "goal": "Judge the importance of the pawn file, king distance and stalemate.",
+      "video": {
+        "title": "Chess Lesson # 64: Queen vs Pawn on the 7th Rank | Fundamental Chess Endgame",
+        "channel": "NM Robert Ramirez",
+        "url": "https://www.youtube.com/watch?v=WFwuuR60o3k",
+        "language": "en",
+        "focus": null
+      },
+      "practice": {
+        "title": "Queen vs Pawn On The 7th",
+        "url": "https://lichess.org/study/RGTgukyK",
+        "task": "Use chapters 1–4. Compare a centre pawn with a bishop or rook pawn and demonstrate a drawn exception. This is optional after lesson 70.",
+        "kind": "study"
+      }
+    }
+  ]
+}

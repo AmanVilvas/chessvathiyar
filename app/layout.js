@@ -1,30 +1,28 @@
+import { Big_Shoulders, Atkinson_Hyperlegible, Permanent_Marker } from 'next/font/google';
 import './globals.css';
-import './home.css';
-import './motion.css';
-import ScrollReveal from '../components/ScrollReveal';
+import './board.css';
+import Motion from '../components/Motion';
+
+const display = Big_Shoulders({ subsets: ['latin'], weight: ['700', '800', '900'], variable: '--f-display', display: 'swap', adjustFontFallback: false });
+const body = Atkinson_Hyperlegible({ subsets: ['latin'], weight: ['400', '700'], variable: '--f-body', display: 'swap' });
+const marker = Permanent_Marker({ subsets: ['latin'], weight: '400', variable: '--f-marker', display: 'swap' });
 
 export const metadata = {
   title: 'ChessVathiyar: chess, made simple',
-  description: 'Rathish Ravi (FIDE 1670), chess teacher, creator and entrepreneur. Chess made simple, enjoyable and accessible to everyone.',
+  description: 'Rathish Ravi (FIDE 1670), chess teacher and creator. Chess made simple, enjoyable and accessible to everyone.',
   openGraph: {
     title: 'ChessVathiyar: chess, made simple',
     description: 'Chess made simple, enjoyable and accessible to everyone.',
   },
 };
-export const viewport = { themeColor: '#05080c', width: 'device-width', initialScale: 1 };
+export const viewport = { themeColor: '#0e1a12', width: 'device-width', initialScale: 1 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
-        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
-      </head>
+    <html lang="en" data-theme="dark" className={`${display.variable} ${body.variable} ${marker.variable}`}>
       <body>
         <a className="skip" href="#main">Skip to content</a>
-        <ScrollReveal />
+        <Motion />
         {children}
       </body>
     </html>
