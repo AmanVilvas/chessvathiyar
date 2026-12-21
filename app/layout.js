@@ -1,6 +1,7 @@
 import { Big_Shoulders, Atkinson_Hyperlegible, Permanent_Marker } from 'next/font/google';
 import './globals.css';
 import './board.css';
+import { Analytics } from '@vercel/analytics/next';
 import Motion from '../components/Motion';
 
 const display = Big_Shoulders({ subsets: ['latin'], weight: ['700', '800', '900'], variable: '--f-display', display: 'swap', adjustFontFallback: false });
@@ -24,6 +25,7 @@ export default function RootLayout({ children }) {
         <a className="skip" href="#main">Skip to content</a>
         <Motion />
         {children}
+        <Analytics />
       </body>
     </html>
   );
